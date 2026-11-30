@@ -1,6 +1,6 @@
 # ISM2411 Lab 13 — First DataFrame - Retail Sales Explorer
 
-**Name:** JoshuaIvey
+**Name:** Joshua Ivey
 
 ## How to Run
 
